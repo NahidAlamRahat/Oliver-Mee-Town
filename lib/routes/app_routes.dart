@@ -30,17 +30,11 @@ class AppRoutes {
   final String notificationScreen = "/notification-screen";
 
   ///====================Auth Screen =================
-  final String signIn = "/sign-in-screen";
-  final String signUp = "/sign-up-screen";
+  final String loginScreen = "/login-in-screen";
+  final String signUpScreen = "/sign-up-screen";
   final String forgetPasswordScreen = "/forget-password-screen";
-  final String cretaeNewPasswordScreen = "/create-new-password-screen";
-  final String onBoardingScreen = "/onboarding-screen";
-  final String subPlanScreen = "/sub-plan-screen";
-  final String locationScreen = "/location-screen";
+  final String loginWithMobileScreen = "/login-with-mobile-screen";
   final String otpScreen = "/otp-screen";
-  final String trackItemScreen = "/track-item-screen";
-  final String findNearby = "/find-nearby-screen";
-  final String shareItem = "/share-item-screen";
-  final String shareUserItemScreen = "/share-item-user-screen";
-  final String signUpWithPersonalData = "/signup-with-personal-data-screen";
+  final String selectBirthScreen = "/select-birth-screen";
+  final String createNewPasswordScreen = "/select-birth-screen";
 }

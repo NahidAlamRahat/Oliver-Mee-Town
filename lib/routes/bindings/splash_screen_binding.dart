@@ -1,5 +1,5 @@
 import 'package:get/get.dart';
-import 'package:meetown/screens/home/auth/splash_screen/controller/splash_controller.dart';
+import 'package:meetown/screens/auth/splash_screen/controller/splash_controller.dart';
 
 class SplashScreenBinding extends Bindings {
   @override
